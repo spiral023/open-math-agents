@@ -1,0 +1,400 @@
+22:19:28 #166624 row b166624-4f5e08fa4709.3: head moved to 3f1d6bd602cd, saved batch row dropped
+22:19:28 #166588 run 46753309399.1: 34s  Tphases=pr=0 prquery=1 refs=32 end=34exit 0 
+22:19:29 #166588 run 46753309399.1: held: statement arxiv-2109.07985 is flagged, no verdict yet
+22:19:31 #166611 run 46787807489.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+22:19:43 #166567 run b166567-d8de4501c723.3: 52s  Tphases=pr=0 prquery=1 refs=26 decide=27 lintprep=33 indexed=34 lint=40 orderstart=40 orderunknown=42 premerge=42 end=52exit 0 already on main
+22:19:45 #166625 row b166625-a08596df0b9a.3: head moved to a5d71ac85295, saved batch row dropped
+22:19:45 #166625 row b166625-a5d71ac85295.3: batch verdict of 2026-12-01T22:04:33Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:19:45 #166626 row b166626-47c9b957ebf3.3: batch verdict of 2026-12-01T22:38:58Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:19:46 #166626 row b166626-deb5fdcd6543.3: batch verdict of 2026-12-02T03:10:55Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:19:46 #166628 row b166628-831109cbaa46.3: batch verdict of 2026-12-01T20:57:00Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:19:55 #166578 run b166578-3dbc527646b0.3: 63s  Tphases=pr=0 prquery=1 refs=28 decide=30 lintprep=49 indexed=50 lint=52 orderstart=52 orderclear=53 premerge=53 end=63exit 0 already on main
+22:19:58 #166585 run b166585-52b9ed4dac6d.3: 65s  Tphases=pr=0 prquery=1 refs=38 decide=38 lintprep=44 indexed=45 lint=48 orderstart=48 orderunknown=55 premerge=55 end=64exit 0 already on main
+22:20:05 #166591 run 46797762864.1: 70s  Tphases=pr=0 prquery=1 refs=54 decide=55 lintprep=60 indexed=61 lint=64 orderstart=64 orderclear=64 premerge=64 end=70exit 0 already on main
+22:20:12 #166599 run b166599-a077d4a1532d.3: 76s  Tphases=pr=0 prquery=1 refs=27 decide=29 lintprep=41 indexed=42 lint=48 orderstart=48 orderunknown=69 premerge=69 end=75exit 0 already on main
+22:20:12 #166580 run 46797683554.1: 79s  Tphases=pr=0 prquery=1 refs=54 decide=55 lintprep=60 indexed=61 lint=69 orderstart=69 orderclear=69 premerge=70 end=79exit 0 already on main
+22:20:14 #166632 row b166632-14aa5d58c0fd.3: batch verdict of 2026-12-01T22:19:59Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:20:14 #166633 row b166633-79ea40220cf9.3: batch verdict of 2026-12-01T22:02:11Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:20:14 #166633 row b166633-8fe93b35578a.3: head moved to 79ea40220cf9, saved batch row dropped
+22:20:14 #166634 row b166634-ca8ba09e272c.3: batch verdict of 2026-12-01T20:01:05Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:20:14 #166629 row b166629-25b40d1f94e5.3: pull request closed, saved batch row dropped
+22:20:14 #166635 row b166635-18076c8677ef.3: batch verdict of 2026-12-02T02:57:21Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:20:15 #166631 row b166631-b31fc9e8cfaa.3: pull request closed, saved batch row dropped
+22:20:16 #166635 row b166635-7ca75a6f695c.3: batch verdict of 2026-12-02T05:11:04Z (run 46812959272) cannot be reloaded on this runner, left to the census for a new check
+22:20:17 #166636 row b166636-62303d9d5fa8.3: head moved to f0a39349dd0f, saved batch row dropped
+22:20:17 #166640 row b166640-f8e176cf0119.3: batch verdict of 2026-12-02T01:41:03Z (run 46787419733) cannot be reloaded on this runner, left to the census for a new check
+22:20:21 #166617 run b166617-a83b066f8d33.3: 79s  Tphases=pr=0 prquery=1 refs=59 decide=59 lintprep=63 indexed=64 lint=71 orderstart=71 orderclear=71 premerge=71 end=78exit 0 already on main
+22:20:23 #166635 run 46797867281.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 skip: stale
+22:20:24 #166592 run 46750776573.1: 89s  Tphases=pr=0 prquery=1 refs=70 decide=71 lintprep=75 indexed=75 lint=81 orderstart=81 orderclear=81 premerge=81 end=89exit 0 already on main
+22:20:41 #166622 run 46754159122.1: 55s  Tphases=pr=0 prquery=1 refs=20 decide=20 lintprep=23 indexed=24 lint=27 orderstart=27 orderunknown=45 premerge=45 end=55exit 0 already on main
+22:21:05 queue: 39 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+22:21:12 #166651 row b166651-5d124e98f9bc.3: batch verdict of 2026-12-01T22:22:14Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:21:13 #166654 row b166654-6cd5ee209544.3: batch verdict of 2026-12-01T22:20:34Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:21:13 #166658 row b166658-110af5dc7c25.3: batch verdict of 2026-12-01T21:05:51Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:21:13 #166650 row b166650-506ced20bc09.3: pull request closed, saved batch row dropped
+22:21:21 #166664 row b166664-146fe7708072.3: batch verdict of 2026-12-01T22:15:09Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:21:22 #166667 row b166667-14efc9686038.3: pull request closed, saved batch row dropped
+22:21:25 #166668 run b166668-10f564a58b44.3: 2s  Tphases=pr=0 prfallback=1 end=1exit 0 
+22:21:26 #166675 row b166675-9563bae8a008.3: batch verdict of 2026-12-01T21:08:39Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:22:03 #166601 run b166601-79b621190504.3: 185s  Tphases=pr=0 prquery=1 headref=21 refs=21 decide=23 lintprep=33 indexed=33 lint=36 orderstart=36 orderunknown=69 premerge=69 merged=184 end=185exit 0 merged by git
+22:22:03 #166547 run b166547-2ac205955c2b.3: 312s  Tphases=pr=0 prquery=0 headref=28 refs=28 decide=28 lintprep=49 indexed=50 lint=50 orderstart=50 orderunknown=59 premerge=59 merged=310 end=312exit 0 merged by git
+22:22:03 #166560 run b166560-b18d7dad54fc.3: 192s  Tphases=pr=0 prquery=0 headref=41 refs=41 decide=42 lintprep=47 indexed=48 lint=52 orderstart=52 orderclear=52 premerge=52 merged=190 end=192exit 0 merged by git
+22:22:04 #166539 run b166539-3dcec986f8b9.3: 317s group commit: 24 merges fetch=9.626463957s build=7.289003991s push=12.468615198s builder=group slot=52 requests=25 Tphases=pr=0 prquery=0 headref=11 refs=11 decide=12 lintprep=15 indexed=16 lint=16 orderstart=16 orderunknown=61 premerge=61 merged=315 end=317exit 0 merged by git
+22:22:04 #166565 run b166565-8f930994e62c.3: 192s  Tphases=pr=0 prquery=0 headref=24 refs=24 decide=25 lintprep=34 indexed=35 lint=38 orderstart=38 orderunknown=42 premerge=42 merged=190 end=192exit 0 merged by git
+22:22:04 #166545 run 46748951173.1: 315s  Tphases=pr=0 prquery=1 refs=62 decide=62 lintprep=72 indexed=73 lint=77 orderstart=77 orderclear=77 premerge=77 merged=313 end=315exit 0 merged by git
+22:22:05 #166571 run 46797504150.1: 185s  Tphases=pr=0 prquery=2 refs=64 decide=65 lintprep=69 indexed=70 lint=76 orderstart=76 orderclear=76 premerge=76 merged=182 end=185exit 0 merged by git
+22:22:05 #166551 run b166551-fcde8187e988.3: 275s  Tphases=pr=0 prquery=1 refs=50 decide=50 lintprep=79 indexed=79 lint=82 orderstart=82 orderclear=82 premerge=82 merged=273 end=275exit 0 merged by git
+22:22:05 #166598 run b166598-ef183fb12c25.3: 190s  Tphases=pr=0 prquery=1 headref=20 refs=20 decide=22 lintprep=29 indexed=34 lint=37 orderstart=37 orderunknown=71 premerge=71 merged=187 end=190exit 0 merged by git
+22:22:05 #166608 run b166608-5aef091442b6.3: 186s  Tphases=pr=0 prquery=1 headref=21 refs=21 decide=23 lintprep=31 indexed=33 lint=38 orderstart=38 orderunknown=67 premerge=67 merged=183 end=186exit 0 merged by git
+22:22:06 #166609 run b166609-aa2678a527e0.3: 186s  Tphases=pr=0 prquery=2 headref=22 refs=22 decide=24 lintprep=31 indexed=32 lint=34 orderstart=34 orderunknown=67 premerge=67 merged=183 end=186exit 0 merged by git
+22:22:06 #166620 run 46749227064.1: 158s  Tphases=pr=0 prquery=1 refs=29 decide=29 lintprep=34 indexed=35 lint=39 orderstart=39 orderclear=39 premerge=39 merged=154 end=157exit 0 merged by git
+22:22:06 #166603 run b166603-38775d5881e9.3: 188s  Tphases=pr=1 prquery=2 headref=17 refs=17 decide=18 lintprep=26 indexed=28 lint=29 orderstart=29 orderunknown=69 premerge=69 merged=185 end=188exit 0 merged by git
+22:22:06 #166543 run b166543-b2b916127c6a.3: 318s  Tphases=pr=0 prquery=1 headref=8 refs=8 decide=8 lintprep=27 indexed=28 lint=31 orderstart=31 orderunknown=59 premerge=60 merged=315 end=318exit 0 merged by git
+22:22:06 #166550 run b166550-1820180d1436.3: 289s  Tphases=pr=0 prquery=1 refs=57 decide=58 lintprep=60 indexed=61 lint=61 orderstart=61 orderclear=61 premerge=61 merged=288 end=289exit 0 merged by git
+22:22:06 #166616 run b166616-718f73ec23fa.3: 185s  Tphases=pr=0 prquery=2 refs=47 decide=47 lintprep=53 indexed=54 lint=55 orderstart=55 orderunknown=65 premerge=65 merged=181 end=184exit 0 merged by git
+22:22:07 #166554 run b166554-78c882aca5a9.3: 275s  Tphases=pr=0 prquery=0 refs=47 decide=47 lintprep=76 indexed=77 lint=80 orderstart=80 orderclear=80 premerge=80 merged=272 end=275exit 0 merged by git
+22:22:07 #166584 run 46749465329.1: 193s  Tphases=pr=0 prquery=1 refs=39 decide=40 lintprep=44 indexed=46 lint=49 orderstart=49 orderunknown=54 premerge=54 merged=190 end=193exit 0 merged by git
+22:22:08 #166583 run b166583-b9e6f6972763.3: 195s  Tphases=pr=1 prquery=1 headref=21 refs=21 decide=22 lintprep=31 indexed=33 lint=37 orderstart=38 orderunknown=56 premerge=56 merged=192 end=195exit 0 merged by git
+22:22:08 #166589 run b166589-471459bb8d6d.3: 193s  Tphases=pr=0 prquery=1 headref=20 refs=20 decide=21 lintprep=30 indexed=31 lint=41 orderstart=41 orderunknown=54 premerge=54 merged=190 end=193exit 0 merged by git
+22:22:08 #166600 run b166600-17c71f9819d9.3: 191s  Tphases=pr=0 prquery=1 refs=59 decide=60 lintprep=87 indexed=87 lint=88 orderstart=88 orderclear=88 premerge=88 merged=188 end=191exit 0 merged by git
+22:22:08 #166522 run b166522-adc37cfc723c.3: 325s  Tphases=pr=0 prquery=1 refs=63 decide=63 lintprep=67 indexed=67 lint=70 orderstart=70 orderclear=70 premerge=70 merged=321 end=325exit 0 merged by git
+22:22:09 #144475 run 47436526958.1: 240s  Tphases=pr=0 prquery=1 refs=82 decide=83 lintprep=89 indexed=90 lint=90 orderstart=90 orderclear=91 premerge=91 merged=237 end=240exit 0 merged by git
+22:22:09 #166684 row b166684-751d9f121b84.3: head moved to bc83273ef397, saved batch row dropped
+22:22:10 #144392 run 47436810806.1: 144s  Tphases=pr=0 prquery=2 refs=45 decide=46 lintprep=52 indexed=53 lint=53 orderstart=53 orderclear=54 premerge=54 merged=140 end=144exit 0 merged by git
+22:22:10 #166685 row b166685-4301f100adb9.3: batch verdict of 2026-12-01T22:30:23Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:22:12 #166688 row b166688-a0a4919376ec.3: batch verdict of 2026-12-01T20:54:35Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:22:13 #166690 row b166690-f418620165de.3: batch verdict of 2026-12-02T02:08:11Z (run 46787419733) cannot be reloaded on this runner, left to the census for a new check
+22:22:14 #166695 row b166695-c2341360144a.3: batch verdict of 2026-12-01T23:11:49Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:22:14 #166684 run 46820439572.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+22:22:14 #166367 run 46797632990.1: 610s  Tphases=pr=0 prquery=1 refs=22 decide=22 lintprep=42 indexed=42 lint=46 orderstart=46 ordersame=392 premerge=392 end=610exit 0 already on main
+22:22:14 #166702 row b166702-ef27bcfb3ef5.3: batch verdict of 2026-12-01T20:03:39Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:22:15 #166686 run b166686-8ab9d7a22913.3: 2s  Tphases=pr=0 end=1exit 0 
+22:22:15 #166709 row b166709-adcfb9cf3a82.3: head moved to 7c45b94c9156, saved batch row dropped
+22:22:25 #166676 run b166676-b3d053dbdecf.3: 16s  Tphases=pr=0 prquery=2 headref=15 refs=15 end=16exit 0 
+22:22:25 #166676 run b166676-b3d053dbdecf.3: held: statement mo-90824 is flagged, no verdict yet
+22:22:30 #166657 run b166657-b53ee5be06a6.3: 76s  Tphases=pr=0 prquery=0 refs=47 decide=48 lintprep=57 indexed=58 lint=61 orderstart=61 orderclear=61 premerge=61 end=76exit 0 already on main
+22:22:34 #166712 run b166712-ba57319b53e2.3: 18s  Tphases=pr=0 prquery=1 headref=17 refs=17 end=18exit 0 
+22:22:34 #166712 run b166712-ba57319b53e2.3: held: statement mo-431967 is flagged, no verdict yet
+22:22:49 #166672 run b166672-6874e808f2db.3: 86s  Tphases=pr=0 prquery=1 refs=69 decide=69 lintprep=76 indexed=77 lint=80 orderstart=80 orderclear=81 premerge=81 end=86exit 0 already on main
+22:22:57 #166694 run b166694-393a9251dc37.3: 43s  Tphases=pr=0 prquery=1 refs=21 decide=22 lintprep=27 indexed=28 lint=29 orderstart=29 orderunknown=30 premerge=30 end=43exit 0 already on main
+22:23:10 #166675 run 46798490048.1: 102s  Tphases=pr=1 prquery=1 refs=69 decide=70 lintprep=95 indexed=95 lint=97 orderstart=97 orderclear=97 premerge=97 end=102exit 0 already on main
+22:23:20 #166661 run 46797718564.1: 119s  Tphases=pr=0 prquery=0 refs=74 decide=75 lintprep=111 indexed=111 lint=114 orderstart=114 orderclear=114 premerge=114 end=118exit 0 already on main
+22:23:25 #166709 run 46798287777.1: 69s  Tphases=pr=1 prquery=2 refs=59 decide=60 lintprep=62 indexed=63 lint=65 orderstart=65 orderclear=65 premerge=65 end=69exit 0 already on main
+22:23:31 #166714 row b166714-a97ef5b8c1d0.3: head moved to 739caf4a2dfe, saved batch row dropped
+22:23:31 #166716 row b166716-0abb0401f2c9.3: head moved to 2f5298a35e52, saved batch row dropped
+22:23:31 #166716 row b166716-2f5298a35e52.3: batch verdict of 2026-12-01T21:32:39Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:23:31 #166719 row b166719-a6dc511d4524.3: batch verdict of 2026-12-02T04:31:52Z (run 46804986825) cannot be reloaded on this runner, left to the census for a new check
+22:23:32 #166724 row b166724-8130012a727d.3: head moved to 111faea05129, saved batch row dropped
+22:23:32 #166729 row b166729-42cf18c2baf8.3: head moved to f184cf810cdd, saved batch row dropped
+22:23:32 #166729 row b166729-f184cf810cdd.3: batch verdict of 2026-12-02T02:56:13Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:23:33 #166735 row b166735-03c7633f83da.3: batch verdict of 2026-12-01T20:08:52Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:23:33 #166733 row b166733-e216974ca918.3: pull request closed, saved batch row dropped
+22:23:33 #166741 row b166741-f8585032e8d6.3: batch verdict of 2026-12-01T19:51:14Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:23:34 #166744 row b166744-4e3f9ad4a71b.3: batch verdict of 2026-12-02T02:07:35Z (run 46787419733) cannot be reloaded on this runner, left to the census for a new check
+22:23:34 #166715 run b166715-edff4cd0fa36.3: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 
+22:23:39 #166745 row b166745-bb02c94baf7a.3: batch verdict of 2026-12-02T01:05:22Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:23:40 #166746 row b166746-daa18a7c9b38.3: batch verdict of 2026-12-01T23:29:01Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:23:40 #166761 row b166761-1dd11f0b621d.3: batch verdict of 2026-12-01T20:02:22Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:23:40 #166764 row b166764-0efd0ee10022.3: batch verdict of 2026-12-01T20:19:17Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:23:41 #166755 row b166755-ddd92e5ab818.3: pull request closed, saved batch row dropped
+22:23:41 #166775 row b166775-af8bcefd3b1a.3: head moved to d9716adec1c5, saved batch row dropped
+22:23:42 #166777 row b166777-54786dd1eac7.3: batch verdict of 2026-12-01T20:55:07Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:23:43 #166779 row b166779-6c3e35d1fa19.3: batch verdict of 2026-12-01T22:18:17Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:23:44 #166783 row b166783-59815cc49ad1.3: head moved to c948290fbaa1, saved batch row dropped
+22:23:44 #166783 row b166783-c948290fbaa1.3: batch verdict of 2026-12-02T03:00:35Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:23:45 #166785 row b166785-77a810a80922.3: batch verdict of 2026-12-02T11:52:25Z (run 46871140953) cannot be reloaded on this runner, left to the census for a new check
+22:24:23 #166783 run 46798698305.1: 37s  Tphases=pr=0 prquery=1 refs=36 end=37exit 0 
+22:24:23 #166783 run 46798698305.1: held: statement mo-103196 is flagged, no verdict yet
+22:24:33 #166738 run b166738-4b1489146d6d.3: 60s  Tphases=pr=0 refs=57 decide=57 lint=57 end=58exit 0 
+22:24:51 #166724 run 46752222118.1: 77s  Tphases=pr=0 prquery=1 refs=40 decide=41 lintprep=46 indexed=48 lint=57 orderstart=57 orderunknown=66 premerge=66 end=77exit 0 already on main
+22:24:51 #166727 run b166727-2c354e8df386.3: 79s  Tphases=pr=0 prquery=1 refs=54 decide=55 lintprep=62 indexed=63 lint=69 orderstart=69 orderclear=69 premerge=70 end=79exit 0 already on main
+22:25:05 #166753 run b166753-434cacda8037.3: 85s  Tphases=pr=0 prquery=1 refs=71 decide=71 lintprep=75 indexed=76 lint=78 orderstart=78 orderclear=79 premerge=79 end=85exit 0 already on main
+22:25:11 #166729 run 46798494896.1: 90s  Tphases=pr=0 prquery=1 refs=78 decide=78 lintprep=82 indexed=82 lint=85 orderstart=85 orderclear=85 premerge=85 end=89exit 0 already on main
+22:25:21 #166791 row b166791-c13cc51c9fab.3: batch verdict of 2026-12-02T07:49:39Z (run 46829342003) cannot be reloaded on this runner, left to the census for a new check
+22:25:21 #166793 row b166793-1b920f39cf12.3: batch verdict of 2026-12-02T13:31:19Z (run 46872556977) cannot be reloaded on this runner, left to the census for a new check
+22:25:22 #166794 row b166794-a585cb34c98b.3: batch verdict of 2026-12-02T01:08:04Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:25:22 #166796 row b166796-16e2a820e854.3: batch verdict of 2026-12-01T22:21:45Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:25:22 #166797 row b166797-db12ca483661.3: batch verdict of 2026-12-01T20:17:15Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:25:30 #166800 row b166800-2b1e76bc9746.3: batch verdict of 2026-12-01T19:41:52Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:25:30 #166801 row b166801-7cbacd8be9a0.3: batch verdict of 2026-12-01T19:41:10Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:25:31 #166802 row b166802-6c9064f43217.3: batch verdict of 2026-12-01T20:05:38Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:25:33 #166804 row b166804-b7e01f419bc6.3: batch verdict of 2026-12-02T06:17:34Z (run 46820639501) cannot be reloaded on this runner, left to the census for a new check
+22:25:37 merger: batch-check requested (queued without jobs for at least 30 min)
+22:26:01 #166635 run 46814249452.1: 339s group commit: 20 merges fetch=50.001016235s build=5.832234239s push=14.678181109s builder=group slot=2 requests=27 Tphases=pr=0 prquery=1 refs=39 decide=39 lintprep=41 indexed=42 lint=42 orderstart=42 orderunknown=74 premerge=74 merged=338 end=339exit 0 merged by git
+22:26:01 #166625 run 46754048375.1: 347s  Tphases=pr=0 prquery=1 refs=76 decide=76 lintprep=132 indexed=133 lint=139 orderstart=139 orderclear=139 premerge=139 merged=345 end=347exit 0 merged by git
+22:26:01 #166707 run b166707-36c2f7313eed.3: 226s  Tphases=pr=0 prquery=1 headref=17 refs=17 decide=18 lintprep=23 indexed=24 lint=24 orderstart=24 orderunknown=29 premerge=29 merged=224 end=226exit 0 merged by git
+22:26:02 #166723 run b166723-ab1ea10448d4.3: 149s  Tphases=pr=0 prquery=1 headref=36 refs=36 decide=37 lintprep=46 indexed=47 lint=47 orderstart=48 orderunknown=67 premerge=67 merged=148 end=149exit 0 merged by git
+22:26:02 #166683 run b166683-b8fd29b323be.3: 232s  Tphases=pr=0 prquery=1 headref=18 refs=18 decide=19 lintprep=25 indexed=26 lint=28 orderstart=28 orderunknown=34 premerge=34 merged=230 end=232exit 0 merged by git
+22:26:02 #166749 run b166749-f8d85fffd791.3: 142s  Tphases=pr=0 prquery=0 headref=28 refs=28 decide=29 lintprep=35 indexed=37 lint=40 orderstart=40 orderunknown=59 premerge=59 merged=139 end=142exit 0 merged by git
+22:26:02 #166666 run b166666-0c65e201a739.3: 281s  Tphases=pr=0 prquery=1 headref=33 refs=33 decide=33 lintprep=77 indexed=79 lint=82 orderstart=82 orderclear=83 premerge=83 merged=279 end=281exit 0 merged by git
+22:26:02 #166737 run b166737-c288acf69193.3: 149s  Tphases=pr=0 prquery=1 headref=34 refs=34 decide=35 lintprep=42 indexed=45 lint=48 orderstart=48 orderunknown=66 premerge=66 merged=147 end=149exit 0 merged by git
+22:26:02 #166700 run b166700-49fa78d95481.3: 228s  Tphases=pr=0 prquery=2 headref=19 refs=19 decide=20 lintprep=26 indexed=28 lint=30 orderstart=30 orderclear=30 premerge=30 merged=226 end=228exit 0 merged by git
+22:26:02 #166680 run b166680-0fbf22180930.3: 234s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=13 lintprep=19 indexed=20 lint=24 orderstart=24 orderunknown=34 premerge=34 merged=230 end=233exit 0 merged by git
+22:26:02 #166626 run 46798453386.1: 348s  Tphases=pr=0 prquery=1 refs=42 decide=42 lintprep=45 indexed=46 lint=50 orderstart=50 orderunknown=76 premerge=76 merged=346 end=348exit 0 merged by git
+22:26:03 #166677 run b166677-f897965fdf77.3: 234s  Tphases=pr=1 prquery=1 headref=34 refs=34 decide=35 lintprep=38 indexed=39 lint=41 orderstart=41 orderclear=41 premerge=41 merged=232 end=234exit 0 merged by git
+22:26:04 #166691 run b166691-0407718da865.3: 231s  Tphases=pr=1 prquery=2 refs=30 decide=31 lintprep=42 indexed=42 lint=43 orderstart=43 orderclear=43 premerge=43 merged=229 end=231exit 0 merged by git
+22:26:05 #166660 run b166660-816efdb04ea8.3: 291s  Tphases=pr=0 prquery=1 headref=38 refs=38 decide=38 lintprep=42 indexed=42 lint=43 orderstart=43 orderunknown=48 premerge=48 merged=289 end=291exit 0 merged by git
+22:26:05 #166731 run b166731-8918dff90858.3: 151s  Tphases=pr=0 prquery=1 refs=51 decide=51 lintprep=60 indexed=61 lint=64 orderstart=64 orderunknown=65 premerge=66 merged=147 end=151exit 0 merged by git
+22:26:05 #145610 run 47437113660.1: 237s  Tphases=pr=0 prquery=1 refs=25 decide=26 lintprep=31 indexed=32 lint=32 orderstart=32 orderclear=32 premerge=32 merged=233 end=236exit 0 merged by git
+22:26:05 #166633 run 46754140735.1: 346s  Tphases=pr=0 prquery=1 refs=20 decide=21 lintprep=25 indexed=26 lint=33 orderstart=33 orderunknown=76 premerge=76 merged=343 end=346exit 0 merged by git
+22:26:05 #166639 run b166639-0b3689f04e35.3: 348s  Tphases=pr=1 prquery=1 headref=14 refs=14 decide=15 lintprep=20 indexed=21 lint=26 orderstart=26 orderunknown=78 premerge=78 merged=346 end=348exit 0 merged by git
+22:26:05 #166646 run b166646-ea9df19ef2c2.3: 344s  Tphases=pr=0 prquery=1 headref=9 refs=9 decide=10 lintprep=15 indexed=16 lint=16 orderstart=16 orderunknown=74 premerge=74 merged=343 end=344exit 0 merged by git
+22:26:06 #166655 run b166655-b6ba9c0f1a73.3: 293s  Tphases=pr=0 prquery=0 headref=7 refs=7 decide=7 lintprep=11 indexed=12 lint=23 orderstart=23 orderclear=24 premerge=24 merged=289 end=293exit 0 merged by git
+22:26:13 #166638 run b166638-2b3757f8d53d.3: 356s  Tphases=pr=0 prquery=1 refs=73 decide=74 lintprep=135 indexed=135 lint=138 orderstart=138 orderclear=139 premerge=139 end=355exit 0 already on main
+22:26:13 #166624 run 46751163633.1: 403s  Tphases=pr=0 prquery=0 refs=20 decide=21 lintprep=26 indexed=27 lint=29 orderstart=29 ordersame=160 premerge=160 end=403exit 0 already on main
+22:26:13 #166645 run b166645-be5c405cdad0.3: 355s  Tphases=pr=0 prquery=1 refs=17 decide=18 lintprep=22 indexed=23 lint=28 orderstart=28 orderunknown=77 premerge=77 end=355exit 0 already on main
+22:26:13 #166636 run 46751643590.1: 355s  Tphases=pr=0 prquery=1 refs=77 decide=77 lintprep=134 indexed=135 lint=137 orderstart=137 orderclear=137 premerge=137 end=355exit 0 already on main
+22:26:13 #166643 run 46798413938.1: 354s  Tphases=pr=0 prquery=1 refs=28 decide=28 lintprep=31 indexed=32 lint=34 orderstart=34 orderunknown=76 premerge=76 end=354exit 0 already on main
+22:26:14 #166648 run b166648-e7d16af58207.3: 352s  Tphases=pr=0 prquery=1 refs=28 decide=28 lintprep=31 indexed=32 lint=33 orderstart=33 orderunknown=74 premerge=74 end=352exit 0 already on main
+22:26:14 #166714 run 46749515775.1: 162s  Tphases=pr=0 prquery=1 refs=28 decide=29 lintprep=36 indexed=37 lint=39 orderstart=39 orderclear=40 premerge=40 end=162exit 0 already on main
+22:26:15 queue: 41 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+22:26:16 #166815 row b166815-a286cae8cd45.3: batch verdict of 2026-12-01T19:45:39Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:26:16 #166816 row b166816-21f94de4b528.3: batch verdict of 2026-12-01T22:19:22Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:26:39 #166795 run b166795-ecdbaff69cc9.3: 77s  Tphases=pr=0 prquery=0 refs=55 decide=56 lintprep=68 indexed=68 lint=70 orderstart=70 orderclear=70 premerge=70 end=77exit 0 already on main
+22:26:53 #166811 run b166811-63121b8a585a.3: 38s  Tphases=pr=0 prquery=1 refs=15 decide=16 lintprep=26 indexed=27 lint=28 orderstart=28 orderunknown=32 premerge=32 end=38exit 0 already on main
+22:26:53 #166812 run b166812-ee4c9a5360c8.3: 38s  Tphases=pr=1 prquery=1 refs=17 decide=17 lintprep=22 indexed=22 lint=24 orderstart=24 orderunknown=32 premerge=32 end=38exit 0 already on main
+22:26:54 #166810 run b166810-2394ba710547.3: 69s  Tphases=pr=0 prquery=1 refs=28 decide=29 lintprep=35 indexed=36 lint=38 orderstart=38 orderunknown=63 premerge=63 end=69exit 0 already on main
+22:26:59 #166798 run b166798-5ba1412a8ac1.3: 88s  Tphases=pr=0 prquery=1 refs=77 decide=77 lintprep=80 indexed=81 lint=82 orderstart=82 orderclear=82 premerge=82 end=88exit 0 already on main
+22:27:32 #166820 row b166820-08c146d21af8.3: head moved to f4484d96ec43, saved batch row dropped
+22:27:32 #166820 row b166820-f4484d96ec43.3: batch verdict of 2026-12-01T19:41:27Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:27:32 #166824 row b166824-e6420d664197.3: batch verdict of 2026-12-01T22:21:50Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:27:32 #166826 row b166826-90e9331af4c4.3: batch verdict of 2026-12-01T21:06:45Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:27:33 #166833 row b166833-f76731dc7590.3: head moved to fb6cee91547a, saved batch row dropped
+22:27:33 #166840 row b166840-a9a7b064433d.3: batch verdict of 2026-12-01T19:58:19Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:27:34 #166841 row b166841-8496ab95ded9.3: batch verdict of 2026-12-04T03:07:50Z (run 47249637826) cannot be reloaded on this runner, left to the census for a new check
+22:27:35 #166831 run b166831-bd03f2111b89.3: 2s  Tphases=pr=1 prfallback=1 end=2exit 0 
+22:27:39 #166842 row b166842-2d943012501f.3: batch verdict of 2026-12-02T03:26:23Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:27:39 #166846 row b166846-2ae76bd48f24.3: batch verdict of 2026-12-02T01:07:35Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:27:40 #166850 row b166850-7bdf981ab34a.3: batch verdict of 2026-12-02T01:05:08Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:27:40 #166843 row b166843-337cdebb3817.3: pull request closed, saved batch row dropped
+22:27:41 #166856 row b166856-34d703a1c607.3: pull request closed, saved batch row dropped
+22:27:42 #166859 row b166859-437d266c21d8.3: head moved to f00e011ff717, saved batch row dropped
+22:27:42 #166859 row b166859-f00e011ff717.3: batch verdict of 2026-12-01T19:43:56Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:27:42 #166862 row b166862-8c1dac0b87a5.3: batch verdict of 2026-12-02T00:54:53Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:27:45 #166867 row b166867-37d51a4852f7.3: pull request closed, saved batch row dropped
+22:28:50 #166852 run b166852-3a5777280b7b.3: 70s  Tphases=pr=0 prquery=1 refs=44 decide=44 lintprep=49 indexed=51 lint=53 orderstart=53 orderunknown=61 premerge=61 end=70exit 0 already on main
+22:28:51 #166832 run b166832-d1f07115e405.3: 78s  Tphases=pr=0 prquery=0 refs=48 decide=49 lintprep=54 indexed=55 lint=59 orderstart=59 orderunknown=68 premerge=68 end=78exit 0 already on main
+22:28:51 #166820 run 46727518784.1: 70s  Tphases=pr=0 prquery=0 refs=13 decide=13 lintprep=19 indexed=20 lint=24 orderstart=24 orderunknown=60 premerge=60 end=70exit 0 already on main
+22:28:58 #166864 run b166864-86cdcc0efa56.3: 74s  Tphases=pr=0 prquery=1 refs=19 decide=19 lintprep=25 indexed=26 lint=28 orderstart=28 orderunknown=68 premerge=68 end=74exit 0 already on main
+22:28:59 #166859 run 46727065194.1: 74s  Tphases=pr=0 prquery=1 refs=33 decide=33 lintprep=39 indexed=40 lint=42 orderstart=42 orderunknown=67 premerge=67 end=74exit 0 already on main
+22:29:46 #166874 row b166874-53cd9aafe56a.3: batch verdict of 2026-12-02T01:11:34Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:29:46 #166875 row b166875-fbde7202a775.3: batch verdict of 2026-12-01T19:48:57Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:29:46 #166876 row b166876-2d776980febd.3: batch verdict of 2026-12-01T21:18:33Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:29:46 #166884 row b166884-cff35f424669.3: head moved to d9ba65148444, saved batch row dropped
+22:29:47 #166877 row b166877-025b8a0f6c93.3: pull request closed, saved batch row dropped
+22:29:47 #166881 row b166881-2123f9a9ac06.3: pull request closed, saved batch row dropped
+22:29:48 #166885 row b166885-e9cf4ef6c173.3: batch verdict of 2026-12-01T21:03:46Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:29:48 #166886 row b166886-9791e47bab81.3: batch verdict of 2026-12-01T22:17:10Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:29:48 #166887 row b166887-40dad9329fd7.3: batch verdict of 2026-12-01T21:23:03Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:29:49 #166891 row b166891-6561dea1130e.3: batch verdict of 2026-12-01T20:57:18Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:29:49 #166892 row b166892-94de7c236f0b.3: batch verdict of 2026-12-01T20:10:32Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:30:01 #166898 row b166898-96eedf70c6ad.3: head moved to 4668d0332ddf, saved batch row dropped
+22:30:01 #166899 row b166899-6542d515d19a.3: batch verdict of 2026-12-01T22:41:46Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:30:03 #166902 row b166902-1403d313d4b2.3: batch verdict of 2026-12-01T22:16:13Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:30:04 #166905 row b166905-5e28abd34672.3: batch verdict of 2026-12-01T21:25:38Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:30:05 #166906 row b166906-2d6927fc45dc.3: batch verdict of 2026-12-01T23:19:49Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:30:07 #166907 row b166907-c570d35b3d65.3: head moved to c0b79dd70e66, saved batch row dropped
+22:30:26 #166872 run b166872-dbca9270b26a.3: 40s  Tphases=pr=0 prquery=0 refs=29 decide=29 lintprep=33 indexed=34 lint=34 orderstart=34 orderclear=34 premerge=34 end=40exit 0 already on main
+22:30:27 #166908 row b166908-67f4726f73e5.3: batch verdict of 2026-12-01T23:28:44Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:30:29 #166909 row b166909-5d148baeefec.3: pull request closed, saved batch row dropped
+22:30:35 #166915 row b166915-bf0d57ada03c.3: batch verdict of 2026-12-01T22:30:40Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:30:35 #166916 row b166916-beb93268b322.3: batch verdict of 2026-12-01T23:12:43Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:30:36 #166920 row b166920-f1338f7b18e3.3: batch verdict of 2026-12-01T21:11:56Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:30:47 queue: 41 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+22:30:51 #166776 run b166776-c9de2347d5d9.3: 428s  Tphases=pr=0 prquery=1 headref=31 refs=31 decide=32 lintprep=39 indexed=40 lint=41 orderstart=41 orderunknown=77 premerge=77 merged=427 end=428exit 0 merged by git
+22:30:51 #166836 run b166836-552e36bc4da6.3: 197s  Tphases=pr=1 prquery=1 headref=46 refs=47 decide=47 lintprep=52 indexed=53 lint=54 orderstart=54 orderunknown=68 premerge=68 merged=196 end=197exit 0 merged by git
+22:30:51 #166855 run b166855-4bfb2ff8a5cf.3: 191s  Tphases=pr=1 prquery=1 headref=27 refs=27 decide=27 lintprep=33 indexed=35 lint=35 orderstart=35 orderunknown=61 premerge=61 merged=189 end=191exit 0 merged by git
+22:30:51 #166788 run 46798582079.1: 423s  Tphases=pr=0 prquery=1 refs=50 decide=51 lintprep=56 indexed=58 lint=64 orderstart=64 orderunknown=71 premerge=71 merged=421 end=423exit 0 merged by git
+22:30:51 #166835 run b166835-8fa1b4201ad4.3: 198s  Tphases=pr=0 prquery=1 refs=67 decide=67 lintprep=72 indexed=74 lint=77 orderstart=77 orderclear=78 premerge=78 merged=196 end=198exit 0 merged by git
+22:30:52 #166770 run b166770-23b9123d9d18.3: 430s  Tphases=pr=0 prquery=1 headref=16 refs=16 decide=16 lintprep=22 indexed=23 lint=28 orderstart=28 orderunknown=78 premerge=78 merged=428 end=430exit 0 merged by git
+22:30:52 #166853 run b166853-85bada7bd270.3: 191s  Tphases=pr=0 prquery=1 headref=29 refs=30 decide=31 lintprep=37 indexed=38 lint=42 orderstart=42 orderunknown=61 premerge=61 merged=189 end=191exit 0 merged by git
+22:30:52 #166834 run b166834-b3314e8b43a8.3: 199s  Tphases=pr=0 prquery=1 refs=64 decide=65 lintprep=76 indexed=78 lint=80 orderstart=81 orderclear=81 premerge=81 merged=196 end=198exit 0 merged by git
+22:30:52 #166854 run b166854-ff9c0416c413.3: 192s  Tphases=pr=0 prquery=1 headref=27 refs=27 decide=28 lintprep=35 indexed=36 lint=39 orderstart=39 orderunknown=61 premerge=61 merged=189 end=192exit 0 merged by git
+22:30:52 #166827 run 46722659507.1: 199s  Tphases=pr=0 prquery=1 refs=64 decide=65 lintprep=69 indexed=70 lint=73 orderstart=73 orderclear=73 premerge=73 merged=196 end=199exit 0 merged by git
+22:30:52 #166775 run 46752668026.1: 429s  Tphases=pr=0 prquery=1 refs=62 decide=63 lintprep=67 indexed=68 lint=70 orderstart=70 orderunknown=76 premerge=76 merged=426 end=429exit 0 merged by git
+22:30:53 #166803 run 46737442207.1: 320s  Tphases=pr=0 prquery=0 refs=61 decide=62 lintprep=90 indexed=91 lint=92 orderstart=92 orderclear=92 premerge=93 merged=317 end=320exit 0 merged by git
+22:30:53 #166789 run b166789-6992b147b024.3: 392s group commit: 32 merges fetch=22.652539221s build=6.429965611s push=45.565579002s builder=group slot=5 requests=35 Tphases=pr=0 prquery=1 headref=31 refs=31 decide=32 lintprep=61 indexed=62 lint=65 orderstart=65 orderclear=65 premerge=65 merged=389 end=392exit 0 merged by git
+22:30:53 #166922 row b166922-403188117872.3: batch verdict of 2026-12-02T02:53:54Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:30:53 #166778 run b166778-70b9ff8f0ba1.3: 430s  Tphases=pr=0 prquery=0 refs=26 decide=28 lintprep=36 indexed=37 lint=40 orderstart=40 orderunknown=76 premerge=76 merged=427 end=430exit 0 merged by git
+22:30:53 #166829 run b166829-c2c92ca695fe.3: 201s  Tphases=pr=0 prquery=1 headref=36 refs=36 decide=37 lintprep=42 indexed=44 lint=44 orderstart=44 orderunknown=69 premerge=69 merged=200 end=201exit 0 merged by git
+22:30:54 #166773 run b166773-2801209bd329.3: 433s  Tphases=pr=0 prquery=1 refs=62 decide=63 lintprep=98 indexed=98 lint=103 orderstart=103 orderclear=103 premerge=103 merged=428 end=433exit 0 merged by git
+22:30:54 #166927 row b166927-561698365688.3: batch verdict of 2026-12-02T01:08:46Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:30:54 #166838 run b166838-b7a93ab80fe1.3: 200s  Tphases=pr=0 prquery=1 headref=23 refs=23 decide=23 lintprep=27 indexed=27 lint=34 orderstart=34 orderunknown=67 premerge=67 merged=198 end=200exit 0 merged by git
+22:30:54 #166924 row b166924-69e75b2a596d.3: pull request closed, saved batch row dropped
+22:30:54 #166928 row b166928-43d83cd80e18.3: batch verdict of 2026-12-02T01:07:26Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:30:55 #166782 run b166782-5e14e3a22d35.3: 431s  Tphases=pr=0 prquery=0 headref=16 refs=16 decide=18 lintprep=25 indexed=28 lint=32 orderstart=32 orderunknown=76 premerge=76 merged=427 end=431exit 0 merged by git
+22:30:55 #166813 run b166813-6dc2f693b6fd.3: 279s  Tphases=pr=0 prquery=1 headref=11 refs=11 decide=11 lintprep=15 indexed=16 lint=17 orderstart=17 orderunknown=31 premerge=31 merged=277 end=278exit 0 merged by git
+22:30:55 #166814 run b166814-6619f0994f28.3: 279s  Tphases=pr=0 prquery=1 headref=10 refs=10 decide=10 lintprep=22 indexed=22 lint=22 orderstart=22 orderunknown=31 premerge=31 merged=277 end=279exit 0 merged by git
+22:30:55 #145619 run 47437552234.1: 333s  Tphases=pr=0 prquery=0 refs=54 decide=55 lintprep=84 indexed=84 lint=84 orderstart=84 orderclear=84 premerge=84 merged=331 end=333exit 0 merged by git
+22:30:55 #166845 run b166845-2ae76bd48f24.3: 196s  Tphases=pr=1 prquery=1 headref=27 refs=27 decide=27 lintprep=33 indexed=34 lint=37 orderstart=37 orderunknown=62 premerge=62 merged=193 end=196exit 0 merged by git
+22:30:56 #166833 run 46751906825.1: 201s  Tphases=pr=0 prquery=1 refs=39 decide=40 lintprep=45 indexed=47 lint=52 orderstart=52 orderunknown=67 premerge=67 merged=198 end=201exit 0 merged by git
+22:30:56 #166790 run b166790-a07374dc70a1.3: 334s  Tphases=pr=0 prquery=1 headref=26 refs=26 decide=27 lintprep=55 indexed=56 lint=56 orderstart=56 orderclear=57 premerge=57 merged=333 end=334exit 0 merged by git
+22:30:56 #166716 run 46749461230.1: 434s  Tphases=pr=0 prquery=1 refs=40 decide=41 lintprep=45 indexed=46 lint=49 orderstart=49 orderunknown=70 premerge=70 merged=431 end=434exit 0 merged by git
+22:30:56 #166860 run b166860-7bbbebcca106.3: 194s  Tphases=pr=1 prquery=1 headref=34 refs=34 decide=35 lintprep=40 indexed=41 lint=41 orderstart=41 orderunknown=70 premerge=70 merged=191 end=194exit 0 merged by git
+22:30:56 #166931 row b166931-34a81d30fafd.3: batch verdict of 2026-12-02T03:19:48Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:30:56 #166933 row b166933-2037659b7347.3: batch verdict of 2026-12-02T12:03:01Z (run 46871140953) cannot be reloaded on this runner, left to the census for a new check
+22:30:56 #166717 run b166717-9922cf62c5f7.3: 445s  Tphases=pr=1 prquery=1 refs=67 decide=67 lintprep=102 indexed=102 lint=106 orderstart=106 orderclear=106 premerge=106 merged=442 end=445exit 0 merged by git
+22:30:57 #166935 row b166935-4a97c64e5201.3: batch verdict of 2026-12-01T22:06:03Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:30:57 #166818 run b166818-f877c29ea4d8.3: 205s  Tphases=pr=0 prquery=0 refs=68 decide=69 lintprep=110 indexed=111 lint=111 orderstart=111 orderclear=111 premerge=111 merged=202 end=204exit 0 merged by git
+22:30:57 #166936 row b166936-7542dc0a460b.3: batch verdict of 2026-12-01T23:11:12Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:30:57 #166771 run b166771-5d0ae8fa10ca.3: 436s  Tphases=pr=0 prquery=0 refs=57 decide=58 lintprep=94 indexed=94 lint=97 orderstart=97 orderclear=97 premerge=97 merged=433 end=436exit 0 merged by git
+22:30:58 #166754 run b166754-fc02687a1451.3: 437s  Tphases=pr=0 prquery=1 refs=58 decide=59 lintprep=63 indexed=65 lint=69 orderstart=69 orderunknown=71 premerge=71 merged=432 end=437exit 0 merged by git
+22:30:58 #166869 run b166869-6b6b4a0e38e1.3: 154s  Tphases=pr=0 prquery=1 headref=24 refs=24 decide=25 lintprep=67 indexed=67 lint=67 orderstart=67 orderclear=68 premerge=68 merged=148 end=154exit 0 merged by git
+22:30:58 #166806 run b166806-7e38e3aeb7c8.3: 325s  Tphases=pr=0 prquery=1 headref=10 refs=10 decide=11 lintprep=15 indexed=17 lint=18 orderstart=18 orderunknown=74 premerge=74 merged=320 end=325exit 0 merged by git
+22:30:59 #166945 row b166945-b3fe9ada4fe2.3: pull request closed, saved batch row dropped
+22:30:59 #166954 row b166954-5acd146531af.3: batch verdict of 2026-12-01T22:25:40Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:31:00 #166956 row b166956-2fa13d3de760.3: batch verdict of 2026-12-02T04:06:15Z (run 46804986825) cannot be reloaded on this runner, left to the census for a new check
+22:31:00 #166949 row b166949-d712e09d3163.3: pull request closed, saved batch row dropped
+22:31:00 #166952 row b166952-d63f680842dd.3: pull request closed, saved batch row dropped
+22:31:01 #166970 row b166970-e882c0a241e2.3: batch verdict of 2026-12-01T21:03:01Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:31:02 #166973 row b166973-cfa2188c7cf2.3: head moved to 97288835be5f, saved batch row dropped
+22:31:02 #166974 row b166974-42a3bd1dca58.3: head moved to 3d68e311f5a8, saved batch row dropped
+22:31:02 #166977 row b166977-1534aa1b0bf9.3: batch verdict of 2026-12-01T21:05:45Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:31:02 #166979 row b166979-5492ae975e8e.3: batch verdict of 2026-12-01T20:05:09Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:31:03 #166983 row b166983-d4f368ffca44.3: head moved to c3746f966f6b, saved batch row dropped
+22:31:03 #166985 row b166985-05a53831f594.3: batch verdict of 2026-12-02T03:22:46Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:31:04 #166989 row b166989-9a2d16b476bf.3: batch verdict of 2026-12-01T22:29:08Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:31:04 #166986 row b166986-65f4dd739cda.3: pull request closed, saved batch row dropped
+22:31:05 #166990 row b166990-328408907b40.3: batch verdict of 2026-12-01T20:04:33Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:31:05 #166993 row b166993-4bf68fc2d554.3: batch verdict of 2026-12-01T20:10:14Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:31:06 #166995 row b166995-2038164597f9.3: batch verdict of 2026-12-01T19:42:41Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:31:06 #166995 row b166995-9d6c0fa38435.3: head moved to 2038164597f9, saved batch row dropped
+22:31:06 #166992 row b166992-35f570ebeadc.3: pull request closed, saved batch row dropped
+22:31:07 #167003 row b167003-9c30a765cca5.3: pull request closed, saved batch row dropped
+22:31:07 #167006 row b167006-3a8da64552f7.3: batch verdict of 2026-12-01T21:24:29Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:31:11 #167017 row b167017-86d875bfff75.3: pull request closed, saved batch row dropped
+22:31:13 #167019 run b167019-754899284ff6.3: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 skip: stale
+22:31:16 #166858 run b166858-dd02452cbd3c.3: 214s  Tphases=pr=0 prquery=1 refs=69 decide=70 lintprep=109 indexed=110 lint=110 orderstart=110 orderclear=110 premerge=110 end=214exit 0 already on main
+22:31:20 #166809 run b166809-b85440db9152.3: 347s  Tphases=pr=0 prquery=1 refs=72 decide=72 lintprep=95 indexed=95 lint=96 orderstart=96 orderclear=96 premerge=96 end=347exit 0 already on main
+22:31:24 #166792 run b166792-13e6a3ec308e.3: 362s  Tphases=pr=0 prquery=0 refs=9 decide=9 lintprep=14 indexed=15 lint=20 orderstart=20 orderunknown=56 premerge=56 end=361exit 0 already on main
+22:32:01 #166973 run 46753232723.1: 57s  Tphases=pr=0 prquery=1 refs=55 end=57exit 0 
+22:32:01 #166973 run 46753232723.1: held: statement mo-153004 is flagged, no verdict yet
+22:32:04 #167027 row b167027-370a4abd596f.3: head moved to 4a8974bdcde9, saved batch row dropped
+22:32:23 #166934 run b166934-86e68ca435f0.3: 86s  Tphases=pr=0 prquery=1 refs=35 decide=36 lintprep=45 indexed=48 lint=53 orderstart=53 orderunknown=77 premerge=77 end=86exit 0 already on main
+22:32:27 #167028 row b167028-8487f7c09526.3: pull request closed, saved batch row dropped
+22:32:28 #167030 row b167030-aab42e74fa01.3: head moved to d9f054090186, saved batch row dropped
+22:32:30 #167031 row b167031-eafa3f8a1d00.3: head moved to 354ff6c702c3, saved batch row dropped
+22:32:52 #166932 run b166932-90671825d12e.3: 116s  Tphases=pr=0 prquery=1 refs=40 decide=41 lintprep=51 indexed=52 lint=63 orderstart=63 orderunknown=78 premerge=78 end=116exit 0 already on main
+22:32:52 #166995 run 46727789882.1: 104s  Tphases=pr=0 prquery=1 refs=50 decide=51 lintprep=57 indexed=58 lint=67 orderstart=67 orderunknown=68 premerge=68 end=103exit 0 already on main
+22:32:52 #166943 run b166943-29b067f2a6ae.3: 114s  Tphases=pr=0 prquery=1 refs=54 decide=55 lintprep=62 indexed=64 lint=68 orderstart=68 orderunknown=76 premerge=76 end=114exit 0 already on main
+22:33:11 #167032 row b167032-139e058d60b9.3: batch verdict of 2026-12-01T21:14:55Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:33:11 #167033 row b167033-e6a6ed3f0bc6.3: batch verdict of 2026-12-01T22:16:51Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:33:11 #167035 row b167035-67af8025628e.3: batch verdict of 2026-12-01T22:05:32Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:33:13 #167036 row b167036-d7f67695233e.3: head moved to 4b110684ea4e, saved batch row dropped
+22:33:17 #167038 run b167038-a3d57df09701.3: 1s  Tphases=pr=0 end=1exit 0 
+22:33:17 #167025 run b167025-240527ead7ad.3: 75s  Tphases=pr=0 prquery=1 refs=57 decide=57 lintprep=60 indexed=60 lint=63 orderstart=63 orderclear=63 premerge=63 end=75exit 0 already on main
+22:33:46 #166974 run 46753298135.1: 163s  Tphases=pr=0 prquery=1 refs=73 decide=74 lintprep=127 indexed=128 lint=129 orderstart=129 orderclear=129 premerge=129 end=163exit 0 already on main
+22:33:47 #167043 row b167043-f7b139c579a1.3: head moved to 98c88286b01c, saved batch row dropped
+22:34:15 #167019 run 46722904904.1: 178s  Tphases=pr=1 prquery=2 refs=66 decide=66 lintprep=128 indexed=129 lint=131 orderstart=131 orderclear=131 premerge=131 end=178exit 0 
+22:34:19 #167046 row b167046-ae9b341e2be3.3: pull request closed, saved batch row dropped
+22:34:20 #167048 row b167048-6187300b0bed.3: pull request closed, saved batch row dropped
+22:34:44 #167036 run 46753448279.1: 90s  Tphases=pr=0 prquery=1 refs=50 decide=50 lintprep=52 indexed=52 lint=57 orderstart=57 orderunknown=81 premerge=81 end=89exit 0 already on main
+22:34:46 #167041 run b167041-f2791a4102a9.3: 59s  Tphases=pr=0 prquery=1 refs=13 decide=13 lintprep=15 indexed=15 lint=21 orderstart=21 orderunknown=55 premerge=55 end=59exit 0 already on main
+22:34:47 #167043 run 46752848405.1: 54s  Tphases=pr=0 prquery=0 refs=53 end=54exit 0 
+22:34:47 #167043 run 46752848405.1: held: statement mo-169218 is flagged, no verdict yet
+22:34:51 #167034 run b167034-29cae53e2369.3: 100s  Tphases=pr=0 prquery=1 refs=64 decide=64 lintprep=68 indexed=68 lint=70 orderstart=70 orderunknown=84 premerge=84 end=100exit 0 already on main
+22:34:51 #167031 run 46750554158.1: 99s  Tphases=pr=0 prquery=1 refs=60 decide=60 lintprep=63 indexed=63 lint=66 orderstart=66 orderunknown=83 premerge=83 end=99exit 0 already on main
+22:35:00 #166988 run b166988-d9b606d9ce97.3: 236s  Tphases=pr=0 prquery=1 headref=16 refs=16 decide=17 lintprep=23 indexed=25 lint=25 orderstart=25 orderunknown=73 premerge=73 merged=235 end=236exit 0 merged by git
+22:35:01 #167000 run b167000-12ba27126291.3: 235s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=12 lintprep=42 indexed=47 lint=53 orderstart=53 orderunknown=71 premerge=71 merged=233 end=235exit 0 merged by git
+22:35:01 #167015 run b167015-edf454865708.3: 233s  Tphases=pr=0 prquery=1 headref=40 refs=40 decide=43 lintprep=53 indexed=54 lint=59 orderstart=59 orderunknown=69 premerge=69 merged=231 end=233exit 0 merged by git
+22:35:01 #166980 run b166980-00003fc3fa5c.3: 238s  Tphases=pr=0 prquery=1 headref=28 refs=28 decide=28 lintprep=34 indexed=36 lint=37 orderstart=37 orderunknown=74 premerge=74 merged=236 end=238exit 0 merged by git
+22:35:02 #167009 run b167009-40ecb5e2d6c1.3: 233s  Tphases=pr=0 prquery=0 headref=44 refs=44 decide=45 lintprep=53 indexed=54 lint=55 orderstart=55 orderunknown=69 premerge=69 merged=231 end=233exit 0 merged by git
+22:35:02 #166978 run b166978-19057bc1ff63.3: 240s  Tphases=pr=0 prquery=1 headref=40 refs=40 decide=43 lintprep=51 indexed=54 lint=58 orderstart=58 orderunknown=75 premerge=75 merged=237 end=240exit 0 merged by git
+22:35:02 #166912 run b166912-2fbaa657f6bb.3: 272s  Tphases=pr=0 prquery=0 headref=6 refs=6 decide=7 lintprep=54 indexed=56 lint=61 orderstart=61 orderunknown=104 premerge=104 merged=270 end=272exit 0 merged by git
+22:35:02 #166969 run b166969-469548c158e1.3: 241s  Tphases=pr=1 prquery=1 headref=16 refs=16 decide=17 lintprep=47 indexed=50 lint=50 orderstart=50 orderunknown=73 premerge=73 merged=240 end=241exit 0 merged by git
+22:35:02 #167020 run b167020-82f7c613b552.3: 182s  Tphases=pr=0 prquery=1 headref=51 refs=51 decide=52 lintprep=54 indexed=55 lint=58 orderstart=58 orderclear=58 premerge=58 merged=179 end=181exit 0 merged by git
+22:35:02 #166944 run b166944-f3408ccce615.3: 244s  Tphases=pr=0 prquery=1 refs=38 decide=39 lintprep=50 indexed=53 lint=56 orderstart=56 orderunknown=76 premerge=76 merged=242 end=244exit 0 merged by git
+22:35:03 #166946 run b166946-57bce679698e.3: 244s  Tphases=pr=0 prquery=1 refs=42 decide=44 lintprep=54 indexed=57 lint=64 orderstart=64 orderunknown=75 premerge=75 merged=242 end=244exit 0 merged by git
+22:35:03 #167001 run b167001-2e942e45cd03.3: 237s  Tphases=pr=0 prquery=1 refs=37 decide=39 lintprep=52 indexed=54 lint=54 orderstart=54 orderunknown=71 premerge=71 merged=233 end=237exit 0 merged by git
+22:35:04 #166921 run b166921-1aece3307cdb.3: 265s  Tphases=pr=0 prquery=0 refs=91 decide=92 lintprep=125 indexed=126 lint=128 orderstart=128 orderclear=128 premerge=128 merged=264 end=265exit 0 merged by git
+22:35:04 #167026 run b167026-e122921c6106.3: 183s  Tphases=pr=0 prquery=1 headref=13 refs=13 decide=14 lintprep=20 indexed=21 lint=24 orderstart=24 orderunknown=59 premerge=59 merged=180 end=182exit 0 merged by git
+22:35:04 #167005 run b167005-3d370a477daa.3: 237s  Tphases=pr=0 prquery=1 refs=55 decide=56 lintprep=64 indexed=64 lint=65 orderstart=65 orderunknown=70 premerge=70 merged=237 end=237exit 0 merged by git
+22:35:05 #166994 run b166994-4467b658a0b5.3: 239s  Tphases=pr=0 prquery=0 headref=46 refs=46 decide=48 lintprep=53 indexed=55 lint=56 orderstart=56 orderunknown=71 premerge=71 merged=238 end=239exit 0 merged by git
+22:35:05 #167013 run b167013-a7521ac73390.3: 237s  Tphases=pr=0 prquery=1 headref=40 refs=40 decide=42 lintprep=50 indexed=51 lint=55 orderstart=55 orderunknown=69 premerge=69 merged=236 end=237exit 0 merged by git
+22:35:06 #166926 run b166926-a3152eb6c29b.3: 252s  Tphases=pr=0 prquery=1 headref=26 refs=26 decide=27 lintprep=31 indexed=32 lint=34 orderstart=34 orderunknown=80 premerge=80 merged=247 end=252exit 0 merged by git
+22:35:06 #166925 run b166925-5d5f11b13a42.3: 252s  Tphases=pr=0 prquery=1 refs=40 decide=41 lintprep=52 indexed=56 lint=60 orderstart=61 orderunknown=80 premerge=80 merged=247 end=252exit 0 merged by git
+22:35:06 #166950 run b166950-d37707e2bfc5.3: 247s  Tphases=pr=0 prquery=1 refs=37 decide=37 lintprep=50 indexed=53 lint=58 orderstart=58 orderunknown=75 premerge=75 merged=241 end=247exit 0 merged by git
+22:35:06 #166983 run 46750511236.1: 242s  Tphases=pr=0 prquery=1 refs=50 decide=51 lintprep=58 indexed=60 lint=64 orderstart=64 orderunknown=73 premerge=73 merged=240 end=242exit 0 merged by git
+22:35:06 #166868 run b166868-dde413d98915.3: 440s  Tphases=pr=0 prquery=0 refs=65 decide=66 lintprep=106 indexed=106 lint=112 orderstart=112 orderclear=112 premerge=112 end=440exit 0 already on main
+22:35:07 #167016 run b167016-278665518c57.3: 237s  Tphases=pr=0 prquery=1 headref=8 refs=8 decide=9 lintprep=11 indexed=12 lint=14 orderstart=14 orderunknown=67 premerge=67 merged=234 end=237exit 0 merged by git
+22:35:07 #166884 run 46750910182.1: 320s  Tphases=pr=0 prquery=1 refs=23 decide=23 lintprep=26 indexed=27 lint=30 orderstart=30 orderclear=30 premerge=30 merged=316 end=320exit 0 merged by git
+22:35:07 #166901 run b166901-5b92050cbbba.3: 304s  Tphases=pr=0 prquery=1 refs=11 decide=11 lintprep=15 indexed=15 lint=23 orderstart=24 orderunknown=129 premerge=129 end=304exit 0 already on main
+22:35:07 #166984 run b166984-8ca34a473ade.3: 244s  Tphases=pr=0 prquery=1 refs=38 decide=39 lintprep=50 indexed=52 lint=54 orderstart=54 orderunknown=73 premerge=73 end=243exit 0 already on main
+22:35:11 #166871 run b166871-fe99cf49eeec.3: 404s group commit: 23 merges fetch=83.121839644s build=4.546134741s push=28.206534110s builder=group slot=10 requests=35 Tphases=pr=0 prquery=1 refs=49 decide=49 lintprep=77 indexed=77 lint=79 orderstart=79 orderclear=79 premerge=79 end=404exit 0 already on main
+22:35:11 #166940 run b166940-771388ba750c.3: 254s  Tphases=pr=0 prquery=1 refs=36 decide=37 lintprep=46 indexed=49 lint=54 orderstart=54 orderunknown=77 premerge=77 end=254exit 0 already on main
+22:35:11 #166918 run b166918-f4800ca768b5.3: 275s  Tphases=pr=0 prquery=1 refs=93 decide=94 lintprep=128 indexed=128 lint=132 orderstart=132 orderclear=132 premerge=132 end=275exit 0 already on main
+22:35:11 #166937 run b166937-96938e73ac6f.3: 254s  Tphases=pr=0 prquery=1 refs=36 decide=37 lintprep=47 indexed=49 lint=55 orderstart=55 orderunknown=77 premerge=77 end=254exit 0 already on main
+22:35:12 #166959 run b166959-ee6996eccdfd.3: 250s  Tphases=pr=0 prquery=1 refs=39 decide=40 lintprep=51 indexed=53 lint=55 orderstart=55 orderunknown=73 premerge=73 end=250exit 0 already on main
+22:35:12 #166894 run 46752467435.1: 322s  Tphases=pr=0 prquery=1 refs=56 decide=56 lintprep=155 indexed=156 lint=158 orderstart=158 orderclear=158 premerge=158 end=321exit 0 already on main
+22:35:12 #166898 run 46750370249.1: 310s  Tphases=pr=0 prquery=1 refs=25 decide=25 lintprep=58 indexed=59 lint=60 orderstart=60 orderunknown=130 premerge=130 end=310exit 0 already on main
+22:35:13 #166895 run 46749825631.1: 312s  Tphases=pr=0 prquery=1 refs=22 decide=22 lintprep=26 indexed=27 lint=28 orderstart=28 orderunknown=45 premerge=45 end=312exit 0 already on main
+22:35:13 #166914 run b166914-3eef4745180a.3: 278s  Tphases=pr=0 prquery=0 refs=62 decide=62 lintprep=115 indexed=115 lint=116 orderstart=116 orderclear=116 premerge=116 end=278exit 0 already on main
+22:35:19 #167058 row b167058-59fddcedc199.3: batch verdict of 2026-12-01T22:32:06Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:35:19 #167051 row b167051-38cd8924cd09.3: pull request closed, saved batch row dropped
+22:35:19 #167062 row b167062-af138849afc4.3: batch verdict of 2026-12-01T20:13:07Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:35:19 #167063 row b167063-c8df5d66ac62.3: batch verdict of 2026-12-01T20:00:25Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:35:20 #167069 row b167069-48838926d7a0.3: pull request closed, saved batch row dropped
+22:35:21 #167085 row b167085-085f313ace72.3: batch verdict of 2026-12-01T20:54:46Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:35:21 #167086 row b167086-9d55ed50442c.3: batch verdict of 2026-12-01T20:13:53Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:35:21 #167087 row b167087-ba713c8fb2fc.3: head moved to d987caf63f92, saved batch row dropped
+22:35:22 #167087 row b167087-d987caf63f92.3: batch verdict of 2026-12-01T22:03:17Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:35:22 #167088 row b167088-0e5fd04e3b3a.3: batch verdict of 2026-12-01T21:15:42Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:35:22 #167093 row b167093-4b2540f5d193.3: batch verdict of 2026-12-01T19:45:03Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:35:22 #167095 row b167095-84f00379a0ef.3: batch verdict of 2026-12-02T00:58:56Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:35:22 #167098 row b167098-2ea40f410607.3: batch verdict of 2026-12-01T22:01:20Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:35:23 #167099 row b167099-cfff3c988323.3: batch verdict of 2026-12-01T21:04:03Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:35:23 #167100 row b167100-cd5a22770aef.3: head moved to acf3e6b4443a, saved batch row dropped
+22:35:36 #167118 row b167118-b9a0500af61c.3: batch verdict of 2026-12-01T21:24:50Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:35:36 #167119 row b167119-9a8889fd58a7.3: batch verdict of 2026-12-02T02:54:02Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+22:35:36 #167105 row b167105-d2ea21f8eab8.3: pull request closed, saved batch row dropped
+22:35:36 #167123 row b167123-ee0db6cf7e4b.3: batch verdict of 2026-12-01T20:16:20Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:35:36 #167124 row b167124-bb26df2dd4f0.3: batch verdict of 2026-12-01T21:19:26Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:35:37 #167112 row b167112-1ed03996b896.3: pull request closed, saved batch row dropped
+22:35:37 #167127 row b167127-85c86b8dc3eb.3: batch verdict of 2026-12-01T22:05:09Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:35:37 #167127 row b167127-ca23845810a7.3: head moved to 85c86b8dc3eb, saved batch row dropped
+22:35:38 #167128 row b167128-c9e16f8bd28f.3: batch verdict of 2026-12-01T23:50:45Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:35:38 #167129 row b167129-d6d89d87d36c.3: batch verdict of 2026-12-01T23:26:45Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:35:38 #167133 row b167133-888c74483221.3: batch verdict of 2026-12-01T21:16:26Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+22:35:40 #167136 row b167136-7a53e8b7880f.3: head moved to f59b1d72b2a7, saved batch row dropped
+22:35:40 #167136 row b167136-f59b1d72b2a7.3: batch verdict of 2026-12-01T22:07:17Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:35:41 #167137 row b167137-d8657cc02698.3: head moved to f62534b7cb6f, saved batch row dropped
+22:35:41 #167137 row b167137-f62534b7cb6f.3: batch verdict of 2026-12-01T22:02:32Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:35:41 #167138 row b167138-3e8749111d29.3: batch verdict of 2026-12-01T23:41:27Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:35:42 #167144 row b167144-4f492c2cd329.3: batch verdict of 2026-12-01T19:50:25Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:35:44 #167148 row b167148-033fd987d6b2.3: batch verdict of 2026-12-01T23:16:19Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+22:35:45 #167154 row b167154-c0ee4b0116c9.3: batch verdict of 2026-12-04T09:32:35Z (run 47299375264) cannot be reloaded on this runner, left to the census for a new check
+22:35:46 #167157 row b167157-8f145304ffbb.3: pull request closed, saved batch row dropped
+22:35:49 #167158 row b167158-0747f77da589.3: batch verdict of 2026-12-01T20:01:10Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:35:49 #167159 row b167159-c241ab7d5be5.3: batch verdict of 2026-12-01T20:02:35Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:35:53 #167085 run 46751336783.1: 30s  Tphases=pr=0 prquery=1 refs=30 end=30exit 0 
+22:35:53 #167085 run 46751336783.1: held: statement mo-175738 is flagged, no verdict yet
+22:36:02 #167050 run b167050-cef0d2108525.3: 44s  Tphases=pr=0 prquery=1 headref=16 refs=16 decide=17 lintprep=23 indexed=26 lint=31 end=43exit 0 REJECTED
+22:36:05 #167169 row b167169-fc6019ee1d7d.3: batch verdict of 2026-12-02T01:10:30Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:36:07 #167172 row b167172-b4a25195a638.3: batch verdict of 2026-12-01T20:14:19Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:36:08 #167174 row b167174-357aba7da8d2.3: pull request closed, saved batch row dropped
+22:36:32 #167145 run b167145-711111855087.3: 50s  Tphases=pr=0 headref=48 refs=48 decide=49 lint=49 end=50exit 0 
+22:36:44 #167065 run b167065-bb94b34936ba.3: 84s  Tphases=pr=0 prquery=0 refs=13 decide=14 lintprep=19 indexed=23 lint=28 orderstart=28 orderunknown=74 premerge=74 end=83exit 0 already on main
+22:36:44 #167093 run 46751300501.1: 81s  Tphases=pr=0 prquery=1 refs=44 decide=44 lintprep=49 indexed=50 lint=52 orderstart=52 orderunknown=71 premerge=71 end=81exit 0 already on main
+22:36:44 #167084 run 46751314662.1: 82s  Tphases=pr=0 prquery=1 refs=52 decide=52 lintprep=64 indexed=64 lint=67 orderstart=68 orderunknown=72 premerge=72 end=82exit 0 already on main
+22:36:45 #167064 run b167064-d02b7ec04b04.3: 86s  Tphases=pr=1 prquery=1 refs=46 decide=47 lintprep=67 indexed=68 lint=69 orderstart=69 orderunknown=75 premerge=75 end=86exit 0 already on main
+22:37:01 #167100 run 46750995388.1: 97s  Tphases=pr=0 prquery=1 refs=96 end=97exit 0 
+22:37:01 #167100 run 46750995388.1: held: statement mo-108465 is flagged, no verdict yet
+22:37:06 #167052 run b167052-16333488ea47.3: 107s  Tphases=pr=0 prquery=0 refs=73 decide=75 lintprep=83 indexed=84 lint=92 end=107exit 1  (comment refused, retried later)
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 prquery=0 refs=73 decide=75 lintprep=83 indexed=84 lint=92 end=107
+22:37:22 #167087 run 46753533900.1: 104s  Tphases=pr=1 prquery=1 refs=74 decide=74 lintprep=91 indexed=91 lint=93 orderstart=93 orderunknown=96 premerge=96 end=104exit 0 already on main
+22:37:23 #167136 run 46754985052.1: 98s  Tphases=pr=0 prquery=0 refs=49 decide=50 lintprep=55 indexed=56 lint=61 orderstart=61 orderunknown=88 premerge=88 end=97exit 0 already on main
+22:37:23 #167137 run 46753615043.1: 97s  Tphases=pr=0 prquery=1 refs=42 decide=43 lintprep=50 indexed=51 lint=60 orderstart=60 orderunknown=88 premerge=88 end=97exit 0 already on main
+22:37:23 #167125 run 46751044193.1: 105s  Tphases=pr=0 prquery=1 refs=59 decide=60 lintprep=65 indexed=65 lint=69 orderstart=69 orderunknown=96 premerge=96 end=105exit 0 already on main
+22:37:23 #167178 run b167178-8dd1e01043de.3: 74s  Tphases=pr=0 prquery=0 refs=46 decide=47 lintprep=56 indexed=57 lint=66 orderstart=66 orderclear=66 premerge=66 end=74exit 0 already on main
+22:37:23 #167127 run 46754193227.1: 101s  Tphases=pr=0 prquery=0 refs=70 decide=71 lintprep=73 indexed=73 lint=79 orderstart=79 orderunknown=91 premerge=91 end=100exit 0 already on main
+22:37:51 #167160 run b167160-723b09f8c6c9.3: 122s  Tphases=pr=0 prquery=1 refs=51 decide=51 lintprep=83 indexed=84 lint=87 orderstart=87 orderclear=87 premerge=87 end=122exit 0 already on main
+22:38:06 queue: 41 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+22:38:06 #167192 row b167192-db270cfebff9.3: batch verdict of 2026-12-01T20:06:39Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+22:38:07 #167192 row b167192-fefa18739c2c.3: head moved to db270cfebff9, saved batch row dropped
+22:38:07 #167193 row b167193-1b531b0c1c6b.3: batch verdict of 2026-12-02T00:34:35Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+22:38:07 #167185 row b167185-3e6ca905443e.3: pull request closed, saved batch row dropped
+22:38:07 #167190 row b167190-0fb917ca424f.3: pull request closed, saved batch row dropped
+22:38:07 #167196 row b167196-17194440a964.3: head moved to c1658a5f7412, saved batch row dropped
+22:38:08 #167198 row b167198-682f1a02377a.3: batch verdict of 2026-12-01T22:04:34Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+22:38:08 #167198 row b167198-717332bafa43.3: head moved to 682f1a02377a, saved batch row dropped
